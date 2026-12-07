@@ -1,0 +1,6 @@
+{
+  "name": "Dragon Tiger",
+  "description": "Authentic Dragon Tiger card battle table with live bead-road trends, tactile chip betting, and virtual bankroll progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

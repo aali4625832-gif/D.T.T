@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Dragon Tiger</string>
+    <string name="table_title">ROYAL DRAGON TIGER</string>
+    <string name="dragon_label">DRAGON</string>
+    <string name="tiger_label">TIGER</string>
+    <string name="tie_label">TIE</string>
+    <string name="vs_label">VS</string>
+    <string name="payout_one_to_one">1 : 1</string>
+    <string name="payout_tie">8 : 1</string>
+    <string name="place_your_bets">PLACE YOUR BETS</string>
+    <string name="dealing_cards">DEALING CARDS…</string>
+    <string name="dragon_wins">DRAGON WINS!</string>
+    <string name="tiger_wins">TIGER WINS!</string>
+    <string name="tie_wins">TIE GAME!</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_rebet">Rebet</string>
+    <string name="action_double">2x</string>
+    <string name="action_deal">DEAL</string>
+    <string name="daily_bonus">Daily Bonus</string>
+    <string name="claim_bonus">Claim +2,500</string>
+    <string name="refill_chips">Free Top-Up +5,000</string>
+    <string name="roadmap_title">Bead Road &amp; Shoe Trends</string>
+    <string name="rules_title">How to Play Dragon Tiger</string>
+    <string name="virtual_chips_notice">Virtual chips only for entertainment. No real-money gambling.</string>
+    <string name="cd_dragon_emblem">Dragon emblem</string>
+    <string name="cd_tiger_emblem">Tiger emblem</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+    <string name="cd_rules_button">Game rules and payouts</string>
+    <string name="cd_trends_button">Open detailed roadmap trends</string>
+    <string name="cd_bonus_button">Daily virtual chip bonus</string>
+    <string name="cd_close_dialog">Close</string>
+</resources>
